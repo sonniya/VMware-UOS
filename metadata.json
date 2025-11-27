@@ -1,0 +1,5 @@
+{
+  "name": "VMware & UOS Simulator",
+  "description": "An interactive educational simulation of creating a Virtual Machine in VMware Workstation and installing UnionTech UOS V20.",
+  "requestFramePermissions": []
+}
